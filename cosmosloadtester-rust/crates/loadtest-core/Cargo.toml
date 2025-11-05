@@ -1,0 +1,26 @@
+[package]
+name = "loadtest-core"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+tokio = { workspace = true }
+tokio-tungstenite = { workspace = true }
+futures = { workspace = true }
+tendermint = { workspace = true }
+tendermint-rpc = { workspace = true }
+tendermint-proto = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tracing = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+csv = { workspace = true }
+chrono = { workspace = true }
+url = { workspace = true }
+base64 = { workspace = true }
+parking_lot = { workspace = true }
+once_cell = { workspace = true }
+hdrhistogram = { workspace = true }
